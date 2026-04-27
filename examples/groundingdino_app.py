@@ -18,6 +18,7 @@ def _set_image(state, name, anns=None):
     state.set("detect_msg",       None)
     state.set("_last_click",      None)
     state.set("_last_drawn_bbox", None)
+    state.set("_bbox_corner1",    None)
 
 
 def _clear_detection(state, msg=None):
@@ -173,35 +174,48 @@ def labeling_page(state, source, conf, iou, detect_mode):
             _clear_detection(state)
             state.set("_last_click",      None)
             state.set("_last_drawn_bbox", None)
+            state.set("_bbox_corner1",    None)
 
         pending       = state.get("pending_bbox")
         preview_bytes = state.get("preview_bytes")
 
         if detect_mode == "Draw Box":
             last_drawn = state.get("_last_drawn_bbox")
+            corner1    = state.get("_bbox_corner1")
 
-            # Build canvas background: confirmed annotations + drawn input box + detected bbox
-            display_bgr = utils.draw_boxes(bgr, anns)
+            # Compose display: mask base if detected, then confirmed boxes, markers, drawn box
+            base_bgr    = utils.bytes_to_bgr(preview_bytes) if (pending and preview_bytes) else bgr
+            display_bgr = utils.draw_boxes(base_bgr, anns)
             if last_drawn:
                 display_bgr = utils.draw_pending_box(
-                    display_bgr, last_drawn, color=(0, 220, 255), label="drawn")
-            if pending:
-                display_bgr = utils.draw_pending_box(
-                    display_bgr, pending, color=(0, 200, 100), label="detected")
-            ann_bytes = utils.bgr_to_bytes(display_bgr)
+                    display_bgr, last_drawn, color=(0, 200, 100), label="detected")
+            if corner1:
+                display_bgr = utils.draw_point_marker(display_bgr, corner1[0], corner1[1])
+            display_bytes = utils.bgr_to_bytes(display_bgr)
 
-            result = ui.drawable_canvas(ann_bytes, key="ann_canvas",
-                                        caption=f"{current} — draw a box around an object")
-            if result and "bbox" in result:
-                new_bbox = result["bbox"]
-                if new_bbox != last_drawn:
-                    state.set("_last_drawn_bbox", new_bbox)
-                    _run_detect_box(state, bgr, new_bbox, conf, iou)
-                    import streamlit as st
-                    st.rerun()
-            # Mask preview below the canvas
-            if pending and preview_bytes:
-                ui.image(preview_bytes, caption="🟢 Detected mask — add a label below")
+            hint = ("🖱️ Click second corner to complete the box"
+                    if corner1 else
+                    "🖱️ Click first corner of the bounding box")
+            ui.text(hint)
+            coords     = ui.clickable_image(display_bytes, key="ann_canvas")
+            last_click = state.get("_last_click")
+            if coords is not None and coords != last_click:
+                state.set("_last_click", coords)
+                x, y = coords["x"], coords["y"]
+                if corner1 is None:
+                    state.set("_bbox_corner1", (x, y))
+                else:
+                    x1 = min(corner1[0], x)
+                    y1 = min(corner1[1], y)
+                    x2 = max(corner1[0], x)
+                    y2 = max(corner1[1], y)
+                    if x2 - x1 > 5 and y2 - y1 > 5:
+                        new_bbox = [x1, y1, x2, y2]
+                        state.set("_last_drawn_bbox", new_bbox)
+                        _run_detect_box(state, bgr, new_bbox, conf, iou)
+                    state.set("_bbox_corner1", None)
+                import streamlit as st
+                st.rerun()
         else:
             # Point Click: single frame switches between annotated image and mask preview
             if pending and preview_bytes:

@@ -61,6 +61,9 @@ def bgr_to_bytes(bgr: np.ndarray) -> bytes:
 def pil_to_bgr(img: Image.Image) -> np.ndarray:
     return cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2BGR)
 
+def bytes_to_bgr(data: bytes) -> np.ndarray:
+    return pil_to_bgr(Image.open(io.BytesIO(data)))
+
 # ── Drawing ────────────────────────────────────────────────────────────────────
 
 def draw_boxes(bgr: np.ndarray, anns: list[dict], selected: int | None = None) -> np.ndarray:
@@ -81,6 +84,15 @@ def draw_boxes(bgr: np.ndarray, anns: list[dict], selected: int | None = None) -
         cv2.putText(out, lbl, (x1 + 2, ly), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0,0,0), 1, cv2.LINE_AA)
     cv2.addWeighted(overlay, 0.15, out, 0.85, 0, out)
     return out
+
+def draw_point_marker(bgr: np.ndarray, x: int, y: int,
+                      color=(0, 220, 255), size: int = 14) -> np.ndarray:
+    """Draw a crosshair marker at (x, y) to indicate a selected corner."""
+    out = bgr.copy()
+    cv2.drawMarker(out, (int(x), int(y)), color, cv2.MARKER_CROSS, size, 2, cv2.LINE_AA)
+    cv2.circle(out, (int(x), int(y)), size // 2, color, 1, cv2.LINE_AA)
+    return out
+
 
 def draw_pending_box(bgr: np.ndarray, bbox: list[int],
                      color=(0, 220, 255), label: str = "") -> np.ndarray:
