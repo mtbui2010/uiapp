@@ -1,0 +1,4 @@
+focus in labeling page in groudingdino_app.py:
+- do not use x_pct y_pct line 173- 177 to get point. 
+- Use mouse click location to get point location
+- display  images (camera, captured, annotated) in 1 image frame. Replaced each other via states

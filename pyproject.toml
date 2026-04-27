@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uiapp"
+version = "0.1.0"
+description = "FastAPI-like framework for building interactive Python UI applications"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+dependencies = [
+    "streamlit>=1.33.0",
+    "streamlit-image-coordinates>=0.4.1",
+    "streamlit-drawable-canvas>=0.9.3",
+]
+
+[project.optional-dependencies]
+cv = [
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+    "Pillow>=10.0.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+    "black",
+    "ruff",
+    "mypy",
+]
+
+[project.scripts]
+uiapp = "uiapp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uiapp*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
