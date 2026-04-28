@@ -1,0 +1,95 @@
+{
+  "image": "capture_20260427_160552_aug_flip_h.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        712,
+        235,
+        808,
+        373
+      ],
+      "category": "milk carton. milk. drink. beverage."
+    },
+    {
+      "bbox": [
+        850,
+        300,
+        1019,
+        490
+      ],
+      "category": "mug cup. cup. mug."
+    },
+    {
+      "bbox": [
+        617,
+        58,
+        703,
+        309
+      ],
+      "category": "pringles snack. pringles. snack. food."
+    },
+    {
+      "bbox": [
+        422,
+        187,
+        582,
+        330
+      ],
+      "category": "chocolate cake box. chocopie. food."
+    },
+    {
+      "bbox": [
+        626,
+        363,
+        844,
+        549
+      ],
+      "category": "controller. remote control."
+    },
+    {
+      "bbox": [
+        492,
+        321,
+        640,
+        438
+      ],
+      "category": "sponge."
+    },
+    {
+      "bbox": [
+        496,
+        450,
+        603,
+        558
+      ],
+      "category": "fish can. canned fish. canned food. food."
+    },
+    {
+      "bbox": [
+        215,
+        429,
+        334,
+        532
+      ],
+      "category": "fish can. canned fish. canned food. food."
+    },
+    {
+      "bbox": [
+        366,
+        334,
+        491,
+        447
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        277,
+        291,
+        373,
+        383
+      ],
+      "category": "persimmon. fruit. food."
+    }
+  ]
+}

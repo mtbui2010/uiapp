@@ -1,0 +1,77 @@
+{
+  "image": "capture_20260427_155702_aug_flip_h.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        898,
+        204,
+        1045,
+        444
+      ],
+      "category": "spray bottle. spray refresher."
+    },
+    {
+      "bbox": [
+        754,
+        196,
+        816,
+        328
+      ],
+      "category": "water bottle. bottle. water. drink. beverage."
+    },
+    {
+      "bbox": [
+        625,
+        194,
+        712,
+        332
+      ],
+      "category": "cup. plastic cup."
+    },
+    {
+      "bbox": [
+        625,
+        378,
+        886,
+        537
+      ],
+      "category": "snack bag. snack. food."
+    },
+    {
+      "bbox": [
+        494,
+        285,
+        601,
+        376
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        540,
+        173,
+        628,
+        293
+      ],
+      "category": "milk carton. milk. drink. beverage."
+    },
+    {
+      "bbox": [
+        342,
+        193,
+        463,
+        345
+      ],
+      "category": "mug cup. cup."
+    },
+    {
+      "bbox": [
+        330,
+        349,
+        526,
+        536
+      ],
+      "category": "wet  tissue. tissue."
+    }
+  ]
+}

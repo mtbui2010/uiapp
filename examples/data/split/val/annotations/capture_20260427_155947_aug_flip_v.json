@@ -1,0 +1,86 @@
+{
+  "image": "capture_20260427_155947_aug_flip_v.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        273,
+        92,
+        484,
+        200
+      ],
+      "category": "banana. food."
+    },
+    {
+      "bbox": [
+        360,
+        222,
+        501,
+        336
+      ],
+      "category": "bowl. yellow bowl."
+    },
+    {
+      "bbox": [
+        512,
+        302,
+        590,
+        422
+      ],
+      "category": "cup. plastic cup. light blue cup."
+    },
+    {
+      "bbox": [
+        533,
+        56,
+        619,
+        304
+      ],
+      "category": "cake box. cake. zec cake. food."
+    },
+    {
+      "bbox": [
+        635,
+        190,
+        734,
+        279
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        648,
+        280,
+        713,
+        398
+      ],
+      "category": "sauce bottle. sauce."
+    },
+    {
+      "bbox": [
+        739,
+        215,
+        823,
+        299
+      ],
+      "category": "orange. food."
+    },
+    {
+      "bbox": [
+        791,
+        262,
+        921,
+        448
+      ],
+      "category": "spray bottle. spay refresher."
+    },
+    {
+      "bbox": [
+        694,
+        83,
+        900,
+        228
+      ],
+      "category": "wet tissue. tissue."
+    }
+  ]
+}

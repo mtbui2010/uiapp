@@ -1,0 +1,87 @@
+names:
+- anseong tangmyun
+- apple juice box
+- ball
+- banana
+- beverage
+- blue dish
+- bottle
+- bowl
+- box
+- bread
+- brown dish
+- cake
+- cake box
+- can
+- canned coffee
+- canned fish
+- canned food
+- chajangmyun
+- chocolate cake box
+- chocopie
+- coffee
+- coffee can
+- controller
+- cup
+- dish
+- drink
+- evian water
+- fish can
+- food
+- food can
+- fruit
+- green dish
+- instant noodle
+- juice
+- juice box
+- lemon
+- light blue cup
+- light standard tuna
+- milk
+- milk carton
+- mug
+- mug cup
+- nogury ramyun
+- noodle
+- orange
+- orion chocolate
+- pepero snack
+- persimmon
+- plastic cup
+- plastic dish
+- pringles
+- pringles snack
+- ramyun
+- red pepper tuna
+- remote control
+- sauce
+- sauce bottle
+- seasoning
+- seasoning  bottle
+- seasoning bottle
+- shin ramyun
+- snack
+- snack bag
+- spay refresher
+- sponge
+- spray bottle
+- spray refresher
+- tennis ball
+- tissue
+- toothpaste
+- toothpaste 2080
+- toothpaste box
+- water
+- water bottle
+- wet  tissue
+- wet tissue
+- wet tissue bag
+- white bowl
+- white cup
+- wooden dish
+- yellow bowl
+- zec cake
+nc: 82
+path: /media/keti/workdir/remote_dir/uiapp/examples/data/split
+train: train/images
+val: val/images

@@ -1,0 +1,131 @@
+{
+  "image": "capture_20260427_155328.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        389,
+        413,
+        506,
+        522
+      ],
+      "category": "persimmon. fruit. food."
+    },
+    {
+      "bbox": [
+        252,
+        293,
+        373,
+        620
+      ],
+      "category": "controller. remote control."
+    },
+    {
+      "bbox": [
+        354,
+        231,
+        487,
+        386
+      ],
+      "category": "snack bag. pepero snack. snack. food."
+    },
+    {
+      "bbox": [
+        483,
+        190,
+        678,
+        327
+      ],
+      "category": "toothpaste box.  toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        427,
+        476,
+        635,
+        615
+      ],
+      "category": "toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        516,
+        292,
+        763,
+        469
+      ],
+      "category": "instant noodle. noodle. ramyun. anseong tangmyun. food."
+    },
+    {
+      "bbox": [
+        702,
+        402,
+        825,
+        496
+      ],
+      "category": "lemon. fruit."
+    },
+    {
+      "bbox": [
+        678,
+        509,
+        788,
+        618
+      ],
+      "category": "canned food. canned fish. fish can. food."
+    },
+    {
+      "bbox": [
+        847,
+        484,
+        957,
+        591
+      ],
+      "category": "canned food. canned fish. fish can. food."
+    },
+    {
+      "bbox": [
+        706,
+        200,
+        795,
+        322
+      ],
+      "category": "cup. plastic cup."
+    },
+    {
+      "bbox": [
+        789,
+        224,
+        1003,
+        424
+      ],
+      "category": "wet tissue bag. wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        986,
+        297,
+        1075,
+        381
+      ],
+      "category": "tennis ball. ball."
+    },
+    {
+      "bbox": [
+        995,
+        91,
+        1141,
+        313
+      ],
+      "category": "water bottle. water. evian water. drink. beverage."
+    },
+    {
+      "bbox": [
+        965,
+        383,
+        1203,
+        595
+      ],
+      "category": "chocolate cake box. box. orion chocolate. food."
+    }
+  ]
+}

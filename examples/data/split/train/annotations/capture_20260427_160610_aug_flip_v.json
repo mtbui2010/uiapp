@@ -1,0 +1,104 @@
+{
+  "image": "capture_20260427_160610_aug_flip_v.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        400,
+        245,
+        513,
+        400
+      ],
+      "category": "mug cup. cup. mug."
+    },
+    {
+      "bbox": [
+        347,
+        90,
+        572,
+        259
+      ],
+      "category": "controller. remote control."
+    },
+    {
+      "bbox": [
+        517,
+        276,
+        603,
+        400
+      ],
+      "category": "milk carton. milk. drink. beverage."
+    },
+    {
+      "bbox": [
+        613,
+        331,
+        694,
+        562
+      ],
+      "category": "pringles snack. snack. pringles. food."
+    },
+    {
+      "bbox": [
+        529,
+        36,
+        777,
+        281
+      ],
+      "category": "wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        725,
+        324,
+        872,
+        441
+      ],
+      "category": "chocolate cake box. chocopie. food."
+    },
+    {
+      "bbox": [
+        737,
+        236,
+        844,
+        325
+      ],
+      "category": "sponge."
+    },
+    {
+      "bbox": [
+        765,
+        79,
+        863,
+        179
+      ],
+      "category": "canned fish. fish can. food can. food."
+    },
+    {
+      "bbox": [
+        934,
+        119,
+        1035,
+        210
+      ],
+      "category": "canned fish. fish can. food can. food."
+    },
+    {
+      "bbox": [
+        877,
+        211,
+        990,
+        308
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        963,
+        287,
+        1045,
+        368
+      ],
+      "category": "persimmon. fruit. food."
+    }
+  ]
+}

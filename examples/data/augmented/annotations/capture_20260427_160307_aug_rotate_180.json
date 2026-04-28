@@ -1,0 +1,77 @@
+{
+  "image": "capture_20260427_160307_aug_rotate_180.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        885,
+        131,
+        1079,
+        333
+      ],
+      "category": "toothpaste box. toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        678,
+        70,
+        927,
+        227
+      ],
+      "category": "instant noodle. noodle. ramyun. shin ramyun. food."
+    },
+    {
+      "bbox": [
+        769,
+        257,
+        841,
+        452
+      ],
+      "category": "water bottle. bottle. water. drink. beverage."
+    },
+    {
+      "bbox": [
+        568,
+        201,
+        699,
+        341
+      ],
+      "category": "toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        588,
+        302,
+        656,
+        432
+      ],
+      "category": "coffee can. canned coffee. coffee. drink. beverage."
+    },
+    {
+      "bbox": [
+        478,
+        316,
+        561,
+        461
+      ],
+      "category": "coffee can. canned coffee. coffee. drink. beverage."
+    },
+    {
+      "bbox": [
+        362,
+        72,
+        568,
+        259
+      ],
+      "category": "snack bag. pepero snack. snack. food."
+    },
+    {
+      "bbox": [
+        268,
+        235,
+        479,
+        349
+      ],
+      "category": "snack bag. snack."
+    }
+  ]
+}

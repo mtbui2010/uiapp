@@ -1,0 +1,95 @@
+{
+  "image": "capture_20260427_155837_aug_rotate_180.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        738,
+        54,
+        1045,
+        284
+      ],
+      "category": "dish. plastic dish. green dish."
+    },
+    {
+      "bbox": [
+        802,
+        348,
+        925,
+        442
+      ],
+      "category": "bowl. yellow bowl."
+    },
+    {
+      "bbox": [
+        776,
+        294,
+        935,
+        366
+      ],
+      "category": "banana. food."
+    },
+    {
+      "bbox": [
+        657,
+        195,
+        756,
+        286
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        589,
+        104,
+        703,
+        200
+      ],
+      "category": "sponge."
+    },
+    {
+      "bbox": [
+        441,
+        163,
+        650,
+        320
+      ],
+      "category": "wooden dish. dish. brown dish."
+    },
+    {
+      "bbox": [
+        633,
+        271,
+        709,
+        351
+      ],
+      "category": "orange. food."
+    },
+    {
+      "bbox": [
+        619,
+        340,
+        676,
+        451
+      ],
+      "category": "sauce bottle. sauce."
+    },
+    {
+      "bbox": [
+        471,
+        314,
+        607,
+        413
+      ],
+      "category": "bowl. white bowl."
+    },
+    {
+      "bbox": [
+        284,
+        123,
+        441,
+        242
+      ],
+      "category": "dish. blue dish."
+    }
+  ]
+}

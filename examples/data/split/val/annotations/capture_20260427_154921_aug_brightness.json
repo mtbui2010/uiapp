@@ -1,0 +1,122 @@
+{
+  "image": "capture_20260427_154921_aug_brightness.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        187,
+        300,
+        291,
+        500
+      ],
+      "category": "controller. remote control."
+    },
+    {
+      "bbox": [
+        401,
+        288,
+        674,
+        465
+      ],
+      "category": "noodle. instant noodle. ramyun. anseong tangmyun. food."
+    },
+    {
+      "bbox": [
+        279,
+        254,
+        491,
+        432
+      ],
+      "category": "snack. snack bag. pepero snack. food."
+    },
+    {
+      "bbox": [
+        274,
+        423,
+        397,
+        540
+      ],
+      "category": "persimmon. fruit. food."
+    },
+    {
+      "bbox": [
+        398,
+        465,
+        585,
+        559
+      ],
+      "category": "toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        497,
+        214,
+        651,
+        291
+      ],
+      "category": "toothpaste box. toothpaste. toothpaste 2080."
+    },
+    {
+      "bbox": [
+        641,
+        206,
+        733,
+        328
+      ],
+      "category": "cup. plastic cup. white cup."
+    },
+    {
+      "bbox": [
+        725,
+        209,
+        879,
+        396
+      ],
+      "category": "wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        643,
+        360,
+        731,
+        466
+      ],
+      "category": "lemon. fruit."
+    },
+    {
+      "bbox": [
+        597,
+        484,
+        705,
+        600
+      ],
+      "category": "canned food. canned fish. red pepper tuna. food."
+    },
+    {
+      "bbox": [
+        720,
+        454,
+        827,
+        565
+      ],
+      "category": "canned food. canned fish. light standard tuna. food."
+    },
+    {
+      "bbox": [
+        884,
+        63,
+        999,
+        355
+      ],
+      "category": "water bottle. evian water. water. drink. beverage."
+    },
+    {
+      "bbox": [
+        843,
+        389,
+        1022,
+        610
+      ],
+      "category": "chocolate cake box. cake box. orion chocolate. chocopie. food."
+    }
+  ]
+}

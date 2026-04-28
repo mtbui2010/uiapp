@@ -1,0 +1,68 @@
+{
+  "image": "capture_20260427_160426_aug_noise.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        321,
+        323,
+        565,
+        521
+      ],
+      "category": "wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        534,
+        436,
+        620,
+        534
+      ],
+      "category": "lemon. fruit."
+    },
+    {
+      "bbox": [
+        537,
+        238,
+        614,
+        345
+      ],
+      "category": "cup. plastic cup. white cup."
+    },
+    {
+      "bbox": [
+        594,
+        325,
+        811,
+        482
+      ],
+      "category": "instant noodle. noodle. ramyun. food."
+    },
+    {
+      "bbox": [
+        740,
+        214,
+        820,
+        347
+      ],
+      "category": "apple juice box. juice. drink. beverage."
+    },
+    {
+      "bbox": [
+        835,
+        196,
+        934,
+        412
+      ],
+      "category": "water bottle. bottle. water. drink. beverage."
+    },
+    {
+      "bbox": [
+        787,
+        435,
+        870,
+        522
+      ],
+      "category": "tennis ball. ball."
+    }
+  ]
+}

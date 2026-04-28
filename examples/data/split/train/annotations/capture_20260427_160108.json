@@ -1,0 +1,86 @@
+{
+  "image": "capture_20260427_160108.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        287,
+        394,
+        527,
+        583
+      ],
+      "category": "instant noodle. noodle. ramyun. food."
+    },
+    {
+      "bbox": [
+        366,
+        263,
+        545,
+        366
+      ],
+      "category": "instant noodle. noodle. ramyun. food."
+    },
+    {
+      "bbox": [
+        544,
+        239,
+        682,
+        338
+      ],
+      "category": "bowl. white bowl."
+    },
+    {
+      "bbox": [
+        584,
+        330,
+        681,
+        415
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        827,
+        273,
+        904,
+        351
+      ],
+      "category": "orange. fruit. food."
+    },
+    {
+      "bbox": [
+        521,
+        440,
+        707,
+        571
+      ],
+      "category": "dish. blue dish."
+    },
+    {
+      "bbox": [
+        670,
+        362,
+        817,
+        489
+      ],
+      "category": "bowl. yellow bowl."
+    },
+    {
+      "bbox": [
+        696,
+        282,
+        799,
+        370
+      ],
+      "category": "mug cup. cup. mug."
+    },
+    {
+      "bbox": [
+        817,
+        376,
+        937,
+        532
+      ],
+      "category": "wet tissue. tissue."
+    }
+  ]
+}

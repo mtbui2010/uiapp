@@ -1,0 +1,68 @@
+{
+  "image": "capture_20260427_155633_aug_brightness.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        341,
+        262,
+        481,
+        507
+      ],
+      "category": "spray bottle. spray refresher."
+    },
+    {
+      "bbox": [
+        524,
+        255,
+        615,
+        392
+      ],
+      "category": "cup. plastic cup."
+    },
+    {
+      "bbox": [
+        679,
+        248,
+        769,
+        367
+      ],
+      "category": "milk carton. milk. drink. drink. beverage."
+    },
+    {
+      "bbox": [
+        839,
+        251,
+        953,
+        400
+      ],
+      "category": "mug cup. cup."
+    },
+    {
+      "bbox": [
+        520,
+        396,
+        758,
+        533
+      ],
+      "category": "snack bag.  snack. food."
+    },
+    {
+      "bbox": [
+        683,
+        370,
+        789,
+        467
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        750,
+        446,
+        982,
+        585
+      ],
+      "category": "wet tissue. tissue."
+    }
+  ]
+}

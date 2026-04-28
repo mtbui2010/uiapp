@@ -1,0 +1,86 @@
+{
+  "image": "capture_20260427_155532_aug_flip_v.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        316,
+        5,
+        569,
+        203
+      ],
+      "category": "instant noodle. noodle. ramyun. food."
+    },
+    {
+      "bbox": [
+        520,
+        39,
+        803,
+        231
+      ],
+      "category": "cake box. box. zec cake. food."
+    },
+    {
+      "bbox": [
+        401,
+        250,
+        469,
+        388
+      ],
+      "category": "coffee can. canned coffee. coffee. can. drink. beverage."
+    },
+    {
+      "bbox": [
+        477,
+        242,
+        525,
+        363
+      ],
+      "category": "seasoning  bottle. bottle."
+    },
+    {
+      "bbox": [
+        550,
+        242,
+        608,
+        372
+      ],
+      "category": "apple juice box. juice box. drink. beverage."
+    },
+    {
+      "bbox": [
+        639,
+        288,
+        692,
+        399
+      ],
+      "category": "coffee can. canned coffee. coffee. can. drink. beverage."
+    },
+    {
+      "bbox": [
+        622,
+        151,
+        797,
+        283
+      ],
+      "category": "instant noodle. noodle. ramyun."
+    },
+    {
+      "bbox": [
+        791,
+        158,
+        987,
+        293
+      ],
+      "category": "instant noodle. noodle. ramyun. shin ramyun."
+    },
+    {
+      "bbox": [
+        844,
+        90,
+        957,
+        219
+      ],
+      "category": "mug cup. cup. mug."
+    }
+  ]
+}

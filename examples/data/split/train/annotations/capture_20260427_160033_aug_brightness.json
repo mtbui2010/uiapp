@@ -1,0 +1,86 @@
+{
+  "image": "capture_20260427_160033_aug_brightness.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        275,
+        381,
+        502,
+        560
+      ],
+      "category": "instant noodle. noodle. ramyun. anseong tangmyun. food."
+    },
+    {
+      "bbox": [
+        377,
+        276,
+        549,
+        408
+      ],
+      "category": "instant noodle. noodle. nogury ramyun. food."
+    },
+    {
+      "bbox": [
+        559,
+        281,
+        705,
+        398
+      ],
+      "category": "bowl. white bowl."
+    },
+    {
+      "bbox": [
+        487,
+        418,
+        659,
+        545
+      ],
+      "category": "dish. blue dish."
+    },
+    {
+      "bbox": [
+        687,
+        347,
+        782,
+        433
+      ],
+      "category": "bread. food."
+    },
+    {
+      "bbox": [
+        728,
+        236,
+        809,
+        340
+      ],
+      "category": "mug cup. cup. mug."
+    },
+    {
+      "bbox": [
+        690,
+        424,
+        899,
+        554
+      ],
+      "category": "wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        865,
+        325,
+        947,
+        405
+      ],
+      "category": "orange. fruit. food."
+    },
+    {
+      "bbox": [
+        936,
+        377,
+        1082,
+        502
+      ],
+      "category": "bowl. yellow bowl."
+    }
+  ]
+}

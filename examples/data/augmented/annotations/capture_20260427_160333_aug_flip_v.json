@@ -1,0 +1,68 @@
+{
+  "image": "capture_20260427_160333_aug_flip_v.jpg",
+  "annotations": [
+    {
+      "bbox": [
+        278,
+        125,
+        530,
+        313
+      ],
+      "category": "wet tissue. tissue."
+    },
+    {
+      "bbox": [
+        466,
+        85,
+        560,
+        187
+      ],
+      "category": "lemon. fruit."
+    },
+    {
+      "bbox": [
+        541,
+        162,
+        734,
+        283
+      ],
+      "category": "instant noodle. noodle. ramyun. chajangmyun. food."
+    },
+    {
+      "bbox": [
+        507,
+        284,
+        582,
+        390
+      ],
+      "category": "cup. white cup. plastic cup."
+    },
+    {
+      "bbox": [
+        734,
+        92,
+        817,
+        180
+      ],
+      "category": "tennis ball. ball."
+    },
+    {
+      "bbox": [
+        704,
+        254,
+        782,
+        394
+      ],
+      "category": "apple juice box. juice. drink. beverage."
+    },
+    {
+      "bbox": [
+        787,
+        198,
+        885,
+        418
+      ],
+      "category": "water bottle. bottle. water. evian water."
+    }
+  ]
+}

@@ -28,6 +28,8 @@ env/
 *.bin
 *.onnx
 examples/data/checkpoints/
+examples/data/outputs/
+models
 
 # Data files
 examples/data/images/
