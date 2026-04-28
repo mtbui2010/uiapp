@@ -35,6 +35,7 @@ models
 examples/data/images/
 examples/data/annotations/
 examples/data/logs/
+examples/data/split/
 examples/outputs/
 
 # SSL certificates
